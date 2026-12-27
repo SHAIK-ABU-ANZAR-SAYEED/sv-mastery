@@ -33,6 +33,12 @@ level 3:                 s0 = sum                1 value  (L = log2 N levels)
 - an `int` reference model computes the expected sum
 - the check uses `!==`, so an x or z result is caught
 
+## How to run
+```sh
+iverilog -g2012 -o sim adder_tree.sv tb_adder_tree.sv && vvp sim
+verilator --binary -Wall -Wno-fatal adder_tree.sv tb_adder_tree.sv --top tb && ./obj_dir/Vtb
+```
+
 ## Results
 ```
 slang:      0 diagnostics

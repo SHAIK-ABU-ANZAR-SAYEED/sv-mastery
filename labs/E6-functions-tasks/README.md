@@ -1,4 +1,4 @@
-# E1 – Functions and tasks
+# E6 – Functions and tasks
 
 **Goal:** practice the different kinds of subroutine: six small functions and tasks, each with self-checks.
 
@@ -19,6 +19,11 @@ recursion, `ref` arguments (§13.5.2), default values and named argument binding
 | F4 | `swap` | `task` with `ref` arguments |
 | F5 | `max3` | default argument values, named argument binding |
 | F6 | `reverse_bits` | concatenation |
+
+## How to run
+```sh
+verilator --binary -Wall -Wno-fatal functions_tasks.sv --top tb && ./obj_dir/Vtb
+```
 
 ## Results
 ```

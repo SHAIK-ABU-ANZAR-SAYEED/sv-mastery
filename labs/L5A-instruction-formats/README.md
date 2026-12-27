@@ -23,6 +23,11 @@ enum `.name()` (§6.19.5), `inside` (§11.4.13)
 - the opcode picks the format to print: `inside` for the ALU group, `==` for LDI and JMP,
   and an `ILLEGAL` branch for everything else
 
+## How to run
+```sh
+verilator --binary -Wall -Wno-fatal instr_formats.sv --top tb && ./obj_dir/Vtb
+```
+
 ## Results
 ```
 slang:      0 diagnostics

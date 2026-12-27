@@ -17,6 +17,11 @@
 - **Testbench:** loops over all 16 opcodes with the fixed field pattern `A5C`. One combined `!==` check compares
   every output with the expected value, then it counts mismatches and prints PASS/FAIL.
 
+## How to run
+```sh
+verilator --binary -Wall -Wno-fatal decoder.sv --top tb && ./obj_dir/Vtb
+```
+
 ## Results
 ```
 slang:      0 diagnostics
