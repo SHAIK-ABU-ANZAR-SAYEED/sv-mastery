@@ -15,11 +15,11 @@ module lat2 (
   output logic y);
 
   always_comb begin
-    case(sel) begin
+    case(sel)
       2'd0: y=a;
       2'd1: y=b;
       2'd2: y=c;
-    end
+    endcase
   end
 endmodule
 

@@ -59,7 +59,7 @@ module tb;
                .illegal(illegal));
 
   initial begin
-    for ( int k= 4'b0; k<=16; k++) begin
+    for ( int k= 4'b0; k<16; k++) begin
       instr = {k[3:0], 12'hA5C}; #1;
       if (is_alu  !== (k <= 3)  ||
           is_ldi  !== (k == 8)  ||

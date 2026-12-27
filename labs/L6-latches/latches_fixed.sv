@@ -38,6 +38,7 @@ module lat3 (
       x=a;
       y=1'b0;
     end
+  end
 endmodule
 
 module lat4 (
